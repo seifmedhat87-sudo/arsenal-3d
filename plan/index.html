@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsenal 3D — وثيقة اتجاه المرحلة 1</title>
+<meta name="description" content="وثيقة اتجاه المرحلة الأولى لمشروع Arsenal 3D: متحف عسكري رقمي تفاعلي ثلاثي الأبعاد — الرؤية، نظام التصميم، خريطة الصفحات، نموذج البيانات، خطة الأصول ثلاثية الأبعاد، ميزانية الأداء، والسياسة التحريرية.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Arsenal 3D — المرحلة 1">
+<meta property="og:description" content="افتح أشهر أسلحة العالم… قطعة قطعة. وثيقة الاتجاه: الرؤية، نظام التصميم، خريطة الصفحات، نموذج البيانات، خطة الأصول، الأداء، والسياسة التحريرية.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+<div class="progress"><i></i></div>
+
+<header class="topbar">
+  <div class="brand"><b>Arsenal&nbsp;3D</b><span>Phase 01</span></div>
+  <nav aria-label="أقسام الوثيقة">
+    <a href="#vision">الرؤية</a>
+    <a href="#design">التصميم</a>
+    <a href="#pages">الصفحات</a>
+    <a href="#data">البيانات</a>
+    <a href="#assets">الأصول</a>
+    <a href="#perf">الأداء</a>
+    <a href="#editorial">التحرير</a>
+    <a href="#arch">البنية</a>
+    <a href="#phases">المراحل</a>
+    <a href="#decisions">القرارات</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">وثيقة اتجاه · المرحلة 1 من 5</div>
+      <h1 class="hero-title">Arsenal <em>3D</em></h1>
+      <p class="hero-tag">«افتح أشهر أسلحة العالم… قطعة قطعة»</p>
+      <p class="hero-sub">
+        منصة متحف عسكري رقمي تفاعلي: تدوير النموذج، تفكيكه افتراضيًا، فهم آلية عمله، قراءة تاريخه الموثّق، ومقارنته بغيره بنفس المقياس. العربية أساس، والواجهة RTL كاملة.
+      </p>
+      <div class="hero-meta">
+        <span class="hot">المرحلة 1 — اتجاه</span>
+        <span>9 ديسمبر 2026</span>
+        <span>نسخة 0.1</span>
+        <span>هذه الصفحة فقط هي المُنفَّذ</span>
+      </div>
+    </div>
+
+    <figure class="schematic">
+      <svg viewBox="0 0 400 460" role="img" aria-label="مخطط توضيحي لتقسيم بنية إلى طبقات قابلة للعزل">
+        <defs>
+          <pattern id="g1" width="20" height="20" patternUnits="userSpaceOnUse">
+            <path d="M20 0H0V20" fill="none" stroke="rgba(255,255,255,.05)" stroke-width="1"/>
+          </pattern>
+        </defs>
+        <rect x="0.5" y="0.5" width="399" height="459" fill="url(#g1)" stroke="rgba(255,255,255,.14)"/>
+        <path d="M0 0h18M0 0v18M400 0h-18M400 0v18M0 460h18M0 460v-18M400 460h-18M400 460v-18" stroke="#C87A2E" stroke-width="1.2" fill="none"/>
+        <line x1="200" y1="46" x2="200" y2="416" stroke="rgba(255,255,255,.16)" stroke-dasharray="2 6"/>
+
+        <g stroke="rgba(255,255,255,.3)" fill="rgba(255,255,255,.035)">
+          <rect x="118" y="62" width="164" height="34"/>
+          <rect x="110" y="110" width="180" height="34"/>
+          <rect x="124" y="158" width="152" height="34"/>
+          <rect x="116" y="206" width="168" height="34"/>
+        </g>
+        <rect x="132" y="254" width="136" height="34" fill="rgba(200,122,46,.13)" stroke="#C87A2E"/>
+        <rect x="126" y="302" width="148" height="34" stroke="rgba(255,255,255,.3)" fill="rgba(255,255,255,.035)"/>
+
+        <g stroke="rgba(255,255,255,.22)">
+          <line x1="282" y1="79" x2="296" y2="79"/><line x1="290" y1="127" x2="296" y2="127"/>
+          <line x1="276" y1="175" x2="296" y2="175"/><line x1="284" y1="223" x2="296" y2="223"/>
+          <line x1="296" y1="271" x2="300" y2="271"/><line x1="274" y1="319" x2="296" y2="319"/>
+        </g>
+        <g fill="#8B939A" font-family="IBM Plex Mono, monospace" font-size="9.5" text-anchor="start" direction="rtl">
+          <text x="300" y="82">الهيكل</text>
+          <text x="300" y="130">الدرع</text>
+          <text x="300" y="178">المحرك</text>
+          <text x="300" y="226">الأنظمة</text>
+          <text x="304" y="274" fill="#E39A4A">التسليح</text>
+          <text x="300" y="322">الطاقم</text>
+        </g>
+
+        <g stroke="rgba(255,255,255,.16)">
+          <line x1="96" y1="62" x2="96" y2="336"/>
+          <path d="M92 62h8M92 336h8M92 199h8" stroke="rgba(255,255,255,.22)"/>
+        </g>
+        <text x="88" y="203" fill="#74766D" font-family="IBM Plex Mono, monospace" font-size="8.5" text-anchor="end">6</text>
+
+        <g fill="#74766D" font-family="IBM Plex Mono, monospace" font-size="8.5" direction="rtl">
+          <text x="118" y="392" text-anchor="start">LAYERS 01–06</text>
+          <text x="282" y="392" text-anchor="end">SCALE 1:1</text>
+        </g>
+        <line x1="118" y1="400" x2="282" y2="400" stroke="rgba(255,255,255,.14)"/>
+      </svg>
+      <figcaption>مخطط توضيحي لمبدأ الطبقات في الوثيقة — رسم تخطيطي، وليس نموذجًا ثلاثي الأبعاد.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ================= STATUS ================= -->
+<section class="band" id="status">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:32px">
+      <div class="eyebrow">الحالة الآن — بصراحة</div>
+      <h2 style="font-size:clamp(24px,2.8vw,32px)">ما هو موجود، وما ليس موجودًا</h2>
+      <p class="lede">المرحلة 1 قرارات قبل الكود. الصفحة التي تقرأها هي المخرج الوحيد المنفَّذ حتى الآن.</p>
+    </div>
+    <div class="band-grid">
+      <div class="band-col live">
+        <h3>موجود</h3>
+        <ul>
+          <li>هذه الوثيقة: صفحة ساكنة HTML/CSS/JS، تعمل على GitHub Pages بدون خادم.</li>
+          <li>نظام تصميم قابل للاستخدام فورًا: متغيرات CSS، سلّم طباعة، مكوّنات مواصفات حيّة.</li>
+          <li>خريطة صفحات كاملة، نموذج بيانات، ميزانية أداء، سياسة تحريرية.</li>
+        </ul>
+      </div>
+      <div class="band-col missing">
+        <h3>غير موجود</h3>
+        <ul>
+          <li>لا عارض ثلاثي الأبعاد، ولا نموذج AK-47 ولا غيره. لا يوجد أي ملف GLB في المشروع.</li>
+          <li>لا قاعدة بيانات، لا لوحة إدارة، لا حسابات، لا تعليقات، لا مفضلة.</li>
+          <li>لا بحث فعلي على المحتوى (مذكور كخطة فقط)، ولا نماذج مرخّصة أو مملوكة بعد.</li>
+        </ul>
+      </div>
+      <div class="band-col next">
+        <h3>التالي — المرحلة 2</h3>
+        <ul>
+          <li>مشروع Next.js + TypeScript strict، تصدير ساكن، يعمل على Pages من أول commit.</li>
+          <li>الصفحة الرئيسية + عارض 3D قابل لإعادة الاستخدام + Hotspots + بطاقة القطعة.</li>
+          <li>على نموذج AK-47 أولًا — لكن النموذج نفسه يعتمد على قرار الأصول في القسم 05.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 VISION ================= -->
+<section class="sec" id="vision">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">01 / الرؤية</div>
+      <h2>المتحف ليس معرض صور</h2>
+      <p class="lede">كل سلاح يُفتح إلى قطعه، وكل قطعة لها اسم ووظيفة ومادة وعلاقة بغيرها، وكل رقم معه مصدره. الفرق عن فيديو أو مقال أن المستخدم يوقف الحركة ويسأل: ما هذا؟ ولماذا يتحرك هكذا؟</p>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-bottom:var(--s6)">
+      <div class="card">
+        <span class="mini">الفكرة في سطر</span>
+        <h4>نموذج واحد، ثلاث طبقات من الفهم</h4>
+        <p>الشكل (كيف يبدو ويُمسك)، الميكانيكا (ما يتحرك ولماذا)، والسياق (من بناه، ومتى، وأين استُخدم). كل طبقة تُفتح على الأخرى من نفس الشاشة، بدون مغادرة النموذج.</p>
+        <p style="margin-bottom:0">الواجهة تتراجع لصالح النموذج: خلفية داكنة، خطوط رقيقة، وألوان لا تظهر إلا حين تعني شيئًا.</p>
+      </div>
+      <div class="card">
+        <span class="mini">الجمهور</span>
+        <h4>خمسة جماهير، وتجربة واحدة</h4>
+        <ul style="margin:0">
+          <li>محبو التاريخ العسكري: يريدون دقة وتواريخ ومصادر.</li>
+          <li>لاعبو الألعاب ومشاهدو الأفلام: يريدون فهم ما رأوه على الشاشة.</li>
+          <li>الطلاب والباحثون: يريدون مرجعًا يمكن الاقتباس منه.</li>
+          <li>صنّاع المحتوى والصحفيون: يريدون لقطات ومقارنات نظيفة.</li>
+          <li>الجمهور الفضولي: يريد أن يفهم بلا مصطلحات.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="reveal">مكان المنصة بين المراجع</h3>
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s6)">
+      <table class="tbl">
+        <thead><tr><th>المرجع</th><th>ما نأخذه</th><th>ما لا نأخذه</th></tr></thead>
+        <tbody>
+          <tr><td>Sketchfab</td><td>جودة العرض، سهولة التدوير، أداء تحميل جيد</td><td>نماذج بلا سياق موسوعي، وبلا شرح عربي</td></tr>
+          <tr><td>Apple Product Pages</td><td>إيقاع السرد: النموذج هو البطل، والتمرير يقود القصة</td><td>الإبهار بدل المعلومة</td></tr>
+          <tr><td>Imperial War Museum / Smithsonian</td><td>التحقق، الإسناد، الحياد، دقة الوصف</td><td>ثقل الصفحة النصية وانعدام التفاعل</td></tr>
+          <tr><td>World of Guns</td><td>التفكيك الميكانيكي كتجربة ممتعة وقابلة للتكرار</td><td>الطابع اللعبي، والتركيز على السلاح كأداة لا كموضوع</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note reveal">
+      <b>الفجوة التي نبني عليها</b>
+      <p>لا يوجد اليوم مرجع عربي RTL بهذا العمق: طبقات هندسية (مسار الغاز، الهيدروليك، الكهرباء)، مقطع عرضي حقيقي، تفكيك بالطبقات للمدرعات والطائرات، ومقارنة بنفس المقياس. هذه هي المساحة التي تبرر المشروع.</p>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>مبادئ غير قابلة للتفاوض</h3>
+        <ul class="checks">
+          <li><b>لا مكعبات ولا أشكال بدائية</b> كنموذج نهائي. النموذج يُنمذج ويُشطب ويُرمَّز، أو لا يُنشر.</li>
+          <li><b>لا معلومة مختلقة.</b> أي رقم بلا مصدر لا يظهر، وأي فراغ يُكتب صريحًا «غير متاح».</li>
+          <li><b>لا نموذج للزينة.</b> كل نموذج منشور له تفكيك وبطاقات قطع وتفاعل حقيقي.</li>
+          <li><b>لا ادعاء ميزة غير منفَّذة.</b> كل ما في هذه الوثيقة موسوم بمرحلته.</li>
+          <li><b>العربية أولًا.</b> RTL أصلي، لا ترجمة لاحقة على واجهة إنجليزية.</li>
+          <li><b>الأداء جزء من التصميم.</b> نموذج جميل لا يعمل على هاتف متوسط = نموذج فاشل.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>مؤشرات نجاح مقترحة <span class="tag tag--steel">تحتاج تثبيت</span></h3>
+        <div class="kv" style="margin-bottom:var(--s4)">
+          <div><b>2.5s</b><small>LCP على 4G — حد أقصى</small></div>
+          <div><b>45%</b><small>يفتحون بطاقة قطعة — حد أدنى</small></div>
+          <div><b>20%</b><small>يكملون 3 مراحل تفكيك — حد أدنى</small></div>
+          <div><b>8 د</b><small>متوسط زمن الجلسة في صفحة سلاح</small></div>
+        </div>
+        <p style="font-size:13.5px;color:var(--fg-faint);margin:0">أرقام مبدئية للمناقشة، لا التزامات. تُثبَّت بعد أول قياس حقيقي في المرحلة 5.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 DESIGN SYSTEM ================= -->
+<section class="sec" id="design">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">02 / نظام التصميم</div>
+      <h2>داكن عسكري فاخر، وألوان لا تظهر إلا لسبب</h2>
+      <p class="lede">نظام مبني على تباين الأسطح المعدنية، وخطوط شعرية بدل الظلال، ولون كهرماني واحد للتفاعل. الألوان الأخرى ليست زينة: كل لون منها يعني نظامًا ميكانيكيًا بعينه.</p>
+    </div>
+
+    <h3 class="reveal">اللوحة</h3>
+    <div class="sw-grid reveal" style="margin-bottom:var(--s7)">
+      <div class="sw"><span class="chip" style="background:#0B0C0A"></span><div class="meta"><b>فحمي</b><code>--bg</code><i>#0B0C0A</i><small>خلفية الصفحة والمشهد</small></div></div>
+      <div class="sw"><span class="chip" style="background:#141713"></span><div class="meta"><b>أسود لوحي</b><code>--panel</code><i>#141713</i><small>أسطح اللوحات والبطاقات</small></div></div>
+      <div class="sw"><span class="chip" style="background:#23281C"></span><div class="meta"><b>زيتوني داكن</b><code>--olive</code><i>#23281C</i><small>أسطح ثانوية وحدود ممتلئة</small></div></div>
+      <div class="sw"><span class="chip" style="background:#8B939A"></span><div class="meta"><b>رمادي فولاذي</b><code>--steel</code><i>#8B939A</i><small>نص ثانوي وأسطح معدنية</small></div></div>
+      <div class="sw"><span class="chip" style="background:#C87A2E"></span><div class="meta"><b>كهرماني محروق</b><code>--amber</code><i>#C87A2E</i><small>اللون الأساسي: HUD، تركيز، تفاعل</small></div></div>
+      <div class="sw"><span class="chip" style="background:#6FE39B"></span><div class="meta"><b>أخضر HUD</b><code>--hud</code><i>#6FE39B</i><small>بيانات تقنية وحالات سليمة</small></div></div>
+      <div class="sw"><span class="chip" style="background:#C0392B"></span><div class="meta"><b>أحمر خطر</b><code>--danger</code><i>#C0392B</i><small>مكونات خطرة وتحذيرات</small></div></div>
+      <div class="sw"><span class="chip" style="background:#4FB3C9"></span><div class="meta"><b>سماوي هيدروليك</b><code>--hydro</code><i>#4FB3C9</i><small>مسار السوائل والهيدروليك</small></div></div>
+      <div class="sw"><span class="chip" style="background:#D9B23A"></span><div class="meta"><b>أصفر كهرباء</b><code>--elec</code><i>#D9B23A</i><small>الدوائر والأنظمة الكهربائية</small></div></div>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-bottom:var(--s7)">
+      <div>
+        <h3>الطباعة</h3>
+        <p style="font-size:14.5px">IBM Plex Sans Arabic للنص العربي، وIBM Plex Mono لكل رقم تقني ووحدة قياس وتسمية HUD. الأرقام دائمًا بالخط الأحادي مع الوحدة: <span class="mono">3.47 kg</span> لا «٣٫٤٧ كجم» في جداول المواصفات.</p>
+        <div class="tbl-wrap">
+          <table class="tbl" style="min-width:0">
+            <thead><tr><th>العنصر</th><th>الحجم / السطر</th><th>الوزن</th><th>الاستخدام</th></tr></thead>
+            <tbody>
+              <tr><td>عنوان رئيسي</td><td class="num">clamp(52–112) / 0.96</td><td class="num">600</td><td>الرئيسية فقط</td></tr>
+              <tr><td>عنوان قسم</td><td class="num">28–40 / 1.25</td><td class="num">600</td><td>رؤوس الأقسام</td></tr>
+              <tr><td>عنوان فرعي</td><td class="num">19–24 / 1.35</td><td class="num">600</td><td>بطاقات ومراحل</td></tr>
+              <tr><td>نص</td><td class="num">17 / 1.75</td><td class="num">400</td><td>الفقرات</td></tr>
+              <tr><td>نص صغير</td><td class="num">14 / 1.6</td><td class="num">400</td><td>جداول وتفاصيل</td></tr>
+              <tr><td>تسمية تقنية</td><td class="num">11 / 1.4</td><td class="num">500</td><td>HUD وأرقام الأقسام</td></tr>
+              <tr><td>بيانات</td><td class="num">13 / 1.6</td><td class="num">500</td><td>مواصفات وأكواد</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h3>الشبكة والمسافات</h3>
+        <div class="tbl-wrap" style="margin-bottom:var(--s5)">
+          <table class="tbl" style="min-width:0">
+            <thead><tr><th>البند</th><th>القيمة</th></tr></thead>
+            <tbody>
+              <tr><td>وحدة الأساس</td><td class="num">8px</td></tr>
+              <tr><td>سلّم المسافات</td><td class="num">4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96</td></tr>
+              <tr><td>عرض المحتوى</td><td class="num">1180px</td></tr>
+              <tr><td>الشبكة</td><td class="num">12 عمودًا · فاصل 24px</td></tr>
+              <tr><td>نقاط الكسر</td><td class="num">390 · 768 · 1024 · 1440</td></tr>
+              <tr><td>حدود</td><td class="num">1px · rgba(255,255,255,.09)</td></tr>
+              <tr><td>استدارة</td><td class="num">0–4px فقط</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>الحركة</h3>
+        <div class="tbl-wrap">
+          <table class="tbl" style="min-width:0">
+            <thead><tr><th>الرمز</th><th>القيمة</th><th>الاستخدام</th></tr></thead>
+            <tbody>
+              <tr><td><code>--dur-1</code></td><td class="num">120ms</td><td>Hover وفوكس</td></tr>
+              <tr><td><code>--dur-2</code></td><td class="num">240ms</td><td>لوحات ومفاتيح</td></tr>
+              <tr><td><code>--dur-3</code></td><td class="num">480ms</td><td>ظهور الأقسام والكاميرا</td></tr>
+              <tr><td>كاميرا</td><td class="num">spring · damping 0.7</td><td>انتقال للقطعة النشطة</td></tr>
+              <tr><td>محاكاة</td><td class="num">0.1× – 1×</td><td>تحكم يدوي بالسرعة</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="reveal">مكوّنات — نماذج حيّة على هذه الصفحة</h3>
+    <div class="specimen reveal" style="margin-bottom:var(--s6)">
+      <div class="row">
+        <div class="label">تسمية قسم</div>
+        <div class="demo"><span class="eyebrow" style="flex:1;max-width:260px">05 / الأصول ثلاثية الأبعاد</span></div>
+      </div>
+      <div class="row">
+        <div class="label">شريحة قطعة</div>
+        <div class="demo">
+          <span class="chip-part"><b>المكبس الغازي</b><i>Gas piston</i></span>
+          <span class="chip-part" style="border-color:rgba(255,255,255,.2);background:rgba(255,255,255,.03);color:var(--fg-dim)"><b>الحاضن</b><i>Receiver</i></span>
+        </div>
+      </div>
+      <div class="row">
+        <div class="label">نقطة Hotspot</div>
+        <div class="demo"><span class="hotspot"><span class="dot"></span> 03 — مكبس الغاز</span></div>
+      </div>
+      <div class="row">
+        <div class="label">مفتاح طبقة</div>
+        <div class="demo">
+          <label class="toggle"><input type="checkbox" checked><span class="track"></span> مسار الغاز</label>
+          <label class="toggle"><input type="checkbox"><span class="track"></span> الهيدروليك</label>
+        </div>
+      </div>
+      <div class="row">
+        <div class="label">صف مواصفة + مصدر</div>
+        <div class="demo" style="flex-direction:column;align-items:stretch;gap:8px;max-width:420px">
+          <div class="spec-row"><span>الوزن</span><span class="val">3.47 <u>kg</u></span><span class="tag tag--steel">متحف</span></div>
+          <div class="spec-row" style="border-bottom:0"><span>المدى المعلن</span><span class="val">1,000–2,000 <u>km</u></span><span class="tag tag--amber">معلن</span></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="label">شريط تحكم</div>
+        <div class="demo"><input type="range" min="0" max="100" value="40" aria-label="نموذج شريط تحكم للتفكيك"><span class="mono" style="font-size:12px;color:var(--fg-faint)">0.40</span></div>
+      </div>
+      <div class="row">
+        <div class="label">شارات</div>
+        <div class="demo">
+          <span class="tag tag--hud">مصدر مفتوح</span>
+          <span class="tag tag--amber">تقدير مستقل</span>
+          <span class="tag tag--danger">غير موثّق</span>
+          <span class="tag">المرحلة 3</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>عيّنة طبقات حيّة</h3>
+        <p style="font-size:14px">هذا ليس نموذجًا: مربعات تعرض سلوك مفتاح الطبقة فقط.</p>
+        <div class="layer-demo">
+          <svg class="layers-svg" viewBox="0 0 320 150" role="img" aria-label="عيّنة تمثيلية لطبقات قابلة للإظهار والإخفاء">
+            <g id="lay-hull" stroke="#8B939A" fill="rgba(139,147,154,.10)">
+              <rect x="8" y="12" width="304" height="14"/>
+              <rect x="8" y="12" width="304" height="14" transform="translate(0,96)"/>
+            </g>
+            <g id="lay-armor" stroke="#C7CDD2" fill="rgba(199,205,210,.09)">
+              <rect x="26" y="34" width="268" height="12"/>
+            </g>
+            <g id="lay-engine" stroke="#C87A2E" fill="rgba(200,122,46,.14)">
+              <rect x="48" y="54" width="224" height="12"/>
+            </g>
+            <g id="lay-systems" stroke="#D9B23A" fill="rgba(217,178,58,.12)">
+              <rect x="70" y="74" width="180" height="12"/>
+            </g>
+            <g id="lay-crew" stroke="#4FB3C9" fill="rgba(79,179,201,.12)">
+              <rect x="96" y="94" width="128" height="12"/>
+            </g>
+          </svg>
+          <div class="demo" style="display:flex;flex-wrap:wrap;gap:14px">
+            <label class="toggle"><input type="checkbox" checked data-layer="#lay-hull"><span class="track"></span> الهيكل</label>
+            <label class="toggle"><input type="checkbox" checked data-layer="#lay-armor"><span class="track"></span> الدرع</label>
+            <label class="toggle"><input type="checkbox" checked data-layer="#lay-engine"><span class="track"></span> المحرك</label>
+            <label class="toggle"><input type="checkbox" checked data-layer="#lay-systems"><span class="track"></span> الأنظمة</label>
+            <label class="toggle"><input type="checkbox" checked data-layer="#lay-crew"><span class="track"></span> الطاقم</label>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h3>إمكانية الوصول داخل النظام</h3>
+        <ul class="checks">
+          <li><b>تباين AA:</b> النص الأساسي على الفحمي بنسبة 7:1 أو أعلى، والثانوي 4.5:1 أو أعلى. الكهرماني لا يُستخدم لنص طويل.</li>
+          <li><b>فوكس ظاهر:</b> إطار 2px كهرماني بإزاحة 2px على كل عنصر تفاعلي.</li>
+          <li><b>أهداف لمس 44×44px أو أكبر</b>، والشرائح على الهاتف في Bottom Sheet.</li>
+          <li><b>لوحة مفاتيح كاملة:</b> أسهم للتدوير، +/− للتقريب، مسافة لتشغيل المحاكاة، 1–9 للطبقات، Esc لإعادة الكاميرا.</li>
+          <li><b>Reduced Motion:</b> إيقاف التمرير السينمائي والانتقالات التلقائية، ويبقى التحكم اليدوي كاملًا.</li>
+          <li><b>بديل نصي:</b> لكل مشهد وصف نصي، ولكل قطعة وصف مقروء، ولكل رسم بديل 2D عند فشل WebGL.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 PAGES ================= -->
+<section class="sec" id="pages">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 / خريطة الصفحات</div>
+      <h2>سبعة عشر مسارًا، وثلاثة منها فقط تحتاج خادمًا</h2>
+      <p class="lede">كل صفحة سلاح وكل صفحة قطعة تُولَّد من البيانات، لا تُكتب يدويًا. صفحة القطعة هي ما يجعل المنصة قابلة للفهرسة بعمق: 12 قطعة على الأقل لكل سلاح × أربعة نماذج = 48 صفحة في الدفعة الأولى وحدها.</p>
+    </div>
+
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s5)">
+      <table class="tbl">
+        <thead><tr><th>المسار</th><th>الصفحة</th><th>المرحلة</th><th>البناء</th><th>ملاحظة</th></tr></thead>
+        <tbody>
+          <tr><td><code>/</code></td><td>الرئيسية</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>Hero + سرد تمرير + خط زمني + أقسام</td></tr>
+          <tr><td><code>/museum</code></td><td>المتحف / Explore</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>شبكة بصرية + فلاتر فئة/دولة/عصر</td></tr>
+          <tr><td><code>/weapon/[slug]</code></td><td>صفحة السلاح</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>العارض + التفكيك + المحاكاة + البطاقات</td></tr>
+          <tr><td><code>/weapon/[slug]/part/[part]</code></td><td>صفحة القطعة</td><td class="num">3</td><td><span class="tag tag--hud">ساكن</span></td><td>48 صفحة في الدفعة الأولى</td></tr>
+          <tr><td><code>/compare</code></td><td>المقارنة</td><td class="num">3</td><td><span class="tag tag--hud">ساكن</span></td><td>AK-47/M16 · Abrams/T-90 · F-16/MiG-29</td></tr>
+          <tr><td><code>/timeline</code></td><td>الخط الزمني</td><td class="num">3</td><td><span class="tag tag--hud">ساكن</span></td><td>1400 → اليوم، تمرير أفقي</td></tr>
+          <tr><td><code>/glossary</code></td><td>قاموس المصطلحات</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>يظهر كتعريف عند المرور على الكلمة</td></tr>
+          <tr><td><code>/iran</code></td><td>خريطة الترسانة الإيرانية</td><td class="num">4</td><td><span class="tag tag--hud">ساكن</span></td><td>قسم مستقل بقواعده التحريرية الكاملة</td></tr>
+          <tr><td><code>/about</code></td><td>من نحن</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>منهجية العمل ومصادر التمويل</td></tr>
+          <tr><td><code>/editorial-policy</code></td><td>السياسة التحريرية</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>نفس القسم 07 في هذه الوثيقة</td></tr>
+          <tr><td><code>/search</code></td><td>البحث</td><td class="num">3</td><td><span class="tag tag--hud">ساكن</span></td><td>فهرس JSON مُبنى مسبقًا + بحث في المتصفح</td></tr>
+          <tr><td><code>/favorites</code></td><td>المفضلة</td><td class="num">4</td><td><span class="tag tag--amber">حساب</span></td><td>localStorage أولًا، ثم حساب اختياري</td></tr>
+          <tr><td><code>/suggest</code></td><td>اقترح سلاحًا</td><td class="num">4</td><td><span class="tag tag--amber">خادم</span></td><td>نموذج + مراجعة قبل أي نشر</td></tr>
+          <tr><td><code>/admin/*</code></td><td>لوحة الإدارة</td><td class="num">4</td><td><span class="tag tag--danger">خادم + DB</span></td><td>رفع GLB، ربط القطع، نشر، Audit log</td></tr>
+          <tr><td><code>/privacy</code> <code>/terms</code></td><td>الخصوصية والشروط</td><td class="num">5</td><td><span class="tag tag--hud">ساكن</span></td><td>تُكتب قبل أي جمع بيانات</td></tr>
+          <tr><td><code>/404</code></td><td>صفحة 404</td><td class="num">2</td><td><span class="tag tag--hud">ساكن</span></td><td>بنفس الهوية، وبحث مباشر</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-3 reveal">
+      <div class="card"><span class="mini">تنقل أساسي</span><h4>الرئيسية ← المتحف ← السلاح ← القطعة</h4><p style="margin:0;font-size:14px">أربع نقرات كحد أقصى من أي نقطة إلى أي قطعة. صفحة القطعة تعود دائمًا إلى موضعها في النموذج.</p></div>
+      <div class="card"><span class="mini">مسارات جانبية</span><h4>مقارنة · خط زمني · قاموس</h4><p style="margin:0;font-size:14px">لا تُفتح كنوافذ منبثقة، بل صفحات كاملة قابلة للفهرسة والمشاركة.</p></div>
+      <div class="card"><span class="mini">قسم مستقل</span><h4>الترسانة الإيرانية</h4><p style="margin:0;font-size:14px">مسار خاص <code>/iran</code> بقواعده: فصل المعلن عن التقدير، ولا إحداثيات ولا تفاصيل تتجاوز الموسوعي.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 DATA MODEL ================= -->
+<section class="sec" id="data">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">04 / نموذج البيانات</div>
+      <h2>كل رقم في المنصة يحمل مصدره وحالته</h2>
+      <p class="lede">النموذج مبني حول فكرة واحدة: المعلومة ليست قيمة فقط، بل قيمة + أساس + مرجع. هذا ما يجعل قاعدة «المعلن إيرانيًا مقابل التقدير المستقل» قابلة للتنفيذ في الكود، لا مجرد نص في سياسة.</p>
+    </div>
+
+    <div class="grid-3 reveal" style="margin-bottom:var(--s5)">
+      <article class="ent">
+        <header><h4>Weapon</h4><span class="tag tag--hud">جوهري</span></header>
+        <dl>
+          <div class="f"><dt>id, slug</dt><dd>معرّف ثابت ومسار لاتيني</dd></div>
+          <div class="f"><dt>nameAr / nameEn</dt><dd>الاسم بالعربية والإنجليزية</dd></div>
+          <div class="f"><dt>category, era</dt><dd>فردي · دعم · مدرعات · طيران · دفاع جوي · بحرية · تاريخي</dd></div>
+          <div class="f"><dt>countryOfOrigin</dt><dd>بلد المنشأ</dd></div>
+          <div class="f"><dt>designer, year</dt><dd>المصمم وسنة التصميم</dd></div>
+          <div class="f"><dt>summary, history</dt><dd>ملخص وسرد تاريخي موثّق</dd></div>
+          <div class="f"><dt>specs</dt><dd>JSON عام: كل حقل بقيمة وأساس ومرجع</dd></div>
+          <div class="f"><dt>modelUrl, posterUrl</dt><dd>GLB + صورة غلاف</dd></div>
+          <div class="f"><dt>accuracyLevel</dt><dd>درجة الدقة الهندسية المعلنة</dd></div>
+          <div class="f"><dt>status, version</dt><dd>مسودة · مراجعة · منشور</dd></div>
+          <div class="f"><dt>sources[]</dt><dd>مراجع مرتبطة</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>Part</h4><span class="tag tag--hud">جوهري</span></header>
+        <dl>
+          <div class="f"><dt>id, weaponId</dt><dd>المفتاح والسلاح التابع له</dd></div>
+          <div class="f"><dt>meshName</dt><dd>اسم الـMesh في GLB — الربط الفعلي</dd></div>
+          <div class="f"><dt>nameAr / nameEn</dt><dd>اسم القطعة</dd></div>
+          <div class="f"><dt>function</dt><dd>الوظيفة بلغة مبسطة</dd></div>
+          <div class="f"><dt>material</dt><dd>عام: فولاذ · بوليمر · ألمنيوم</dd></div>
+          <div class="f"><dt>relatedPartIds[]</dt><dd>العلاقة بالقطع الأخرى</dd></div>
+          <div class="f"><dt>cameraPreset</dt><dd>زاوية الكاميرا عند الاختيار</dd></div>
+          <div class="f"><dt>layerType</dt><dd>هيكل · درع · محرك · أنظمة · تسليح · طاقم</dd></div>
+          <div class="f"><dt>history?</dt><dd>تاريخ القطعة إن وُجد، بمصدر</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>ExplodeStage</h4></header>
+        <dl>
+          <div class="f"><dt>id, weaponId</dt><dd>المرحلة والسلاح</dd></div>
+          <div class="f"><dt>order</dt><dd>ترتيب المرحلة في الشريط</dd></div>
+          <div class="f"><dt>title, description</dt><dd>اسم المرحلة وشرحها</dd></div>
+          <div class="f"><dt>partIds[]</dt><dd>القطع المتحركة في هذه المرحلة</dd></div>
+          <div class="f"><dt>offsets</dt><dd>متجه الإزاحة لكل قطعة</dd></div>
+          <div class="f"><dt>cameraPreset</dt><dd>كاميرا المرحلة</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>MechanismStage</h4></header>
+        <dl>
+          <div class="f"><dt>id, weaponId, order</dt><dd>المرحلة داخل دورة العمل</dd></div>
+          <div class="f"><dt>title, description</dt><dd>اسم المرحلة وشرحها</dd></div>
+          <div class="f"><dt>duration</dt><dd>زمن المرحلة عند 1×</dd></div>
+          <div class="f"><dt>activeParts[]</dt><dd>القطع المتحركة</dd></div>
+          <div class="f"><dt>animationConfig</dt><dd>مسارات الحركة والمنحنيات</dd></div>
+          <div class="f"><dt>pathHighlight</dt><dd>مسار الغاز أو الهواء أو السائل</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>SystemLayer</h4></header>
+        <dl>
+          <div class="f"><dt>id, weaponId</dt><dd>الطبقة والسلاح</dd></div>
+          <div class="f"><dt>type</dt><dd>gas · air · hydraulic · electric · armor · crew</dd></div>
+          <div class="f"><dt>pathPoints[]</dt><dd>نقاط المسار في فراغ النموذج</dd></div>
+          <div class="f"><dt>color</dt><dd>لون دلالي ثابت من اللوحة</dd></div>
+          <div class="f"><dt>description</dt><dd>شرح ما يجري في الطبقة</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>Variant / Operator / Media</h4></header>
+        <dl>
+          <div class="f"><dt>Variant</dt><dd>name · year · differences · parentVariantId (شجرة تطور)</dd></div>
+          <div class="f"><dt>Operator</dt><dd>countryCode · from · to · status (خريطة الاستخدام)</dd></div>
+          <div class="f"><dt>MediaAppearance</dt><dd>title · type (film/game) · year</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>Source</h4><span class="tag tag--amber">حاكم</span></header>
+        <dl>
+          <div class="f"><dt>id</dt><dd>معرّف قصير يُستخدم في كل حقل</dd></div>
+          <div class="f"><dt>kind</dt><dd>متحف · وكالة رسمية · تقرير بحثي · كتاب · عرض رسمي</dd></div>
+          <div class="f"><dt>title, publisher</dt><dd>العنوان والجهة</dd></div>
+          <div class="f"><dt>url, publishedAt</dt><dd>الرابط وتاريخ النشر</dd></div>
+          <div class="f"><dt>accessedAt</dt><dd>تاريخ الاطلاع</dd></div>
+          <div class="f"><dt>reliability</dt><dd>أساسي · ثانوي · للاستئناس فقط</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>ComplianceCheck</h4><span class="tag tag--danger">بوابة نشر</span></header>
+        <dl>
+          <div class="f"><dt>weaponId</dt><dd>السلاح الخاضع للفحص</dd></div>
+          <div class="f"><dt>items[]</dt><dd>بنود قائمة الامتثال (القسم 07)</dd></div>
+          <div class="f"><dt>result</dt><dd>مطابق · يحتاج تعديل · مرفوض</dd></div>
+          <div class="f"><dt>reviewer, reviewedAt</dt><dd>من راجع ومتى</dd></div>
+          <div class="f"><dt>notes</dt><dd>سبب القرار</dd></div>
+        </dl>
+      </article>
+
+      <article class="ent">
+        <header><h4>Asset</h4><span class="tag tag--steel">جديد</span></header>
+        <dl>
+          <div class="f"><dt>id, weaponId</dt><dd>الأصل والسلاح</dd></div>
+          <div class="f"><dt>origin</dt><dd>إنتاج داخلي · ترخيص · مخصص</dd></div>
+          <div class="f"><dt>license</dt><dd>نوع الترخيص ونطاقه</dd></div>
+          <div class="f"><dt>licenseProof</dt><dd>رابط الفاتورة أو نص الترخيص</dd></div>
+          <div class="f"><dt>attribution</dt><dd>نص الإسناد المطلوب</dd></div>
+          <div class="f"><dt>restrictions</dt><dd>تحريري فقط · منع المشتقات · غير تجاري</dd></div>
+          <div class="f"><dt>triCount</dt><dd>عدد المثلثات ودرجة الجودة الحالية</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>كيف يُخزَّن الرقم</h3>
+        <p style="font-size:14.5px">الحقل لا يحمل رقمًا مجردًا. كل قيمة معها أساسها ومرجعها، والواجهة تعرض الشارة المناسبة تلقائيًا بدل أن يقرر المحرر شكل العرض في كل مرة.</p>
+<pre><code><span class="c">// Weapon.specs — نموذج الحقل</span>
+<span class="s">"range"</span>: {
+  <span class="k">value</span>: [<span class="n">1000</span>, <span class="n">2000</span>],
+  <span class="k">unit</span>: <span class="s">"km"</span>,
+  <span class="k">basis</span>: <span class="s">"announced"</span>,        <span class="c">// announced | independent | museum</span>
+  <span class="k">sourceId</span>: <span class="s">"csis-missile-threat"</span>,
+  <span class="k">note</span>: <span class="s">"نطاق معلن؛ التقديرات المستقلة أقل"</span>
+}</code></pre>
+      </div>
+      <div>
+        <h3>التخزين على مرحلتين</h3>
+        <ul class="checks">
+          <li><b>المراحل 1–3:</b> بيانات في ملفات JSON/MDX داخل الريبو. البناء يولّد الصفحات، وكل تعديل يمر بـPull Request ومراجعة.</li>
+          <li><b>المرحلة 4:</b> PostgreSQL + Prisma بنفس المخطط، ولوحة إدارة تكتب فيه، مع تصدير ثابت عند النشر.</li>
+          <li><b>لا تغيير في الشكل:</b> نفس أسماء الحقول في الملفات وفي قاعدة البيانات، حتى لا يُعاد بناء الواجهة مرتين.</li>
+          <li><b>i18n:</b> الحقول العربية والإنجليزية منفصلة من أول يوم، والقاموس يربط المصطلح بمقابله.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 ASSETS ================= -->
+<section class="sec" id="assets">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">05 / الأصول ثلاثية الأبعاد</div>
+      <h2>النماذج هي المشروع. ولهذا نبدأ بها بصراحة</h2>
+      <p class="lede">لا توجد أداة تُخرج نموذج AK-47 بجودة متحفية من وصف نصي. أي نموذج بمستوى 10/10 هو عمل بشري: نمذجة يدوية، أو أصل مرخّص ثم تنظيف وإعادة بناء. المكعبات والأشكال البدائية مستبعدة كمنتج نهائي، وهذا القرار يحدد الميزانية والجدول أكثر من أي قرار تقني آخر.</p>
+    </div>
+
+    <div class="warn reveal" style="margin-bottom:var(--s6)">
+      <b>الوضع الحالي</b>
+      <p>لا يوجد في المشروع أي نموذج ثلاثي الأبعاد — لا مملوك ولا مرخّص. ما يلي خطة للوصول إليها، وليست وصفًا لأصول موجودة.</p>
+    </div>
+
+    <div class="lanes reveal" style="margin-bottom:var(--s7)">
+      <div class="lane lane--a">
+        <header><b>أ · نبنيه داخليًا</b><span class="tag tag--hud">الأعلى جودة</span></header>
+        <div class="body">
+          <p style="font-size:14.5px">نمذجة يدوية في Blender من مراجع عامة: صور متحفية عالية الدقة، أدلة ميدانية منشورة، براءات، صور استعراضات عسكرية. النموذج يُبنى بقطع منفصلة من البداية، لا قطعة واحدة ثم تُقطَّع.</p>
+          <h4>ما يمكن الوصول إليه</h4>
+          <ul style="font-size:14px">
+            <li>الشكل الخارجي: 8–9/10 مع مراجع جيدة.</li>
+            <li>القطع الرئيسية مفصولة وقابلة للعزل: نعم.</li>
+            <li>الداخل الميكانيكي (مسار الغاز، المغلاق): 6–8/10 حسب توفر المراجع.</li>
+            <li>الداخل غير الموثّق (مدرعة، طائرة): لا يُخترع — يُوسم «تمثيل مبسّط».</li>
+          </ul>
+          <h4>الوقت التقديري</h4>
+          <div class="tbl-wrap">
+            <table class="tbl" style="min-width:0;font-size:13px">
+              <tbody>
+                <tr><td>سلاح فردي</td><td class="num">40–100 ساعة</td></tr>
+                <tr><td>مدرعة</td><td class="num">150–300 ساعة</td></tr>
+                <tr><td>طائرة</td><td class="num">150–350 ساعة</td></tr>
+                <tr><td>صاروخ + قاذفة</td><td class="num">80–160 ساعة</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:12.5px;color:var(--fg-faint);margin:var(--s3) 0 0">تقديرات تخطيطية لفنان تقني واحد، تشمل النمذجة والشطب والـUV والخامات وتسمية القطع. تُراجع بعد أول نموذج فعلي.</p>
+        </div>
+      </div>
+
+      <div class="lane lane--b">
+        <header><b>ب · أصول مرخّصة</b><span class="tag tag--amber">أسرع، بشروط</span></header>
+        <div class="body">
+          <p style="font-size:14.5px">الأسواق: Sketchfab (متجر + نماذج CC)، CGTrader، TurboSquid، وبيع مباشر من فنانين. الجودة تتفاوت كثيرًا: نموذج لعبة جاهز ليس نموذج متحف بقطع مفصولة.</p>
+          <h4>شروط الترخيص المطلوبة</h4>
+          <ul style="font-size:14px">
+            <li>استخدام تجاري، ودائم، وعالمي.</li>
+            <li>السماح بالمشتقات — التفكيك والقطع المقطعي تعديل.</li>
+            <li>لا «تحريري فقط»، ولا ShareAlike، ولا NoDerivatives، ولا NonCommercial.</li>
+            <li>إثبات الترخيص محفوظ في <code>Asset.licenseProof</code>.</li>
+          </ul>
+          <h4>المحاذير الحقيقية</h4>
+          <ul style="font-size:14px">
+            <li><b>Editorial Use Only</b> على TurboSquid ممنوعة للاستخدام التجاري والإعلانات، وتشترط إذن مالك الملكية الفكرية — غير صالحة لموقع فيه إعلانات.</li>
+            <li><b>CC BY-SA</b> يفرض نفس الترخيص على العمل المشتق: يفتح نماذجنا لمنافس.</li>
+            <li><b>CC BY-ND</b> يمنع التعديل، والتفكيك تعديل.</li>
+            <li><b>CC0</b> نادر جدًا في المعدات العسكرية الحديثة.</li>
+          </ul>
+          <p style="font-size:13px;margin-bottom:0">مثال سعري ملاحظ: نموذج AK-47 على TurboSquid بـ<span class="mono">$49</span> — لعبة جاهزة، لا يصلح كأساس متحفي.</p>
+        </div>
+      </div>
+
+      <div class="lane lane--c">
+        <header><b>ج · غير ممكن أو غير مناسب</b><span class="tag tag--danger">خط أحمر</span></header>
+        <div class="body">
+          <ul style="font-size:14px">
+            <li><b>الهندسة الداخلية السرّية</b> للدبابات والطائرات الحديثة: غير متاحة علنًا، وأي «دقة» فيها تخيّل يجب وسمه.</li>
+            <li><b>مسح ضوئي لمعروضات متحفية:</b> يحتاج تصريحًا، وحقوق الصور منفصلة عن حقوق النموذج.</li>
+            <li><b>استخراج نماذج من ألعاب:</b> مخالف لاتفاقيات المستخدم ومخاطرة قانونية مباشرة.</li>
+            <li><b>نماذج مجهولة المصدر:</b> لا تُقبل، ولو كانت مجانية.</li>
+            <li><b>المكعبات كحل مؤقت:</b> ممنوعة كمنتج نهائي، وقد تُستخدم فقط داخل ورشة العمل الداخلية ولا تُنشر.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="reveal">الدفعة الأولى — أربعة نماذج</h3>
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s6)">
+      <table class="tbl">
+        <thead><tr><th>النموذج</th><th>المسار المقترح</th><th>الحد الأدنى للقطع</th><th>ما يحتاج تأكيدًا</th></tr></thead>
+        <tbody>
+          <tr><td>AK-47</td><td>إنتاج داخلي بالكامل — إثبات القدرة</td><td class="num">12 قطعة + 6 مراحل تفكيك</td><td>مراجع داخلية عالية الدقة لآلية الغاز</td></tr>
+          <tr><td>M1 Abrams</td><td>أصل مرخّص ثم تنظيف، أو إنتاج داخلي للطبقات الخارجية فقط</td><td class="num">6 طبقات + مقصورة</td><td>ترخيص تجاري يسمح بالمشتقات</td></tr>
+          <tr><td>F-16</td><td>أصل مرخّص، مع بناء قمرة القيادة داخليًا</td><td class="num">6 مجموعات + محرك</td><td>حقوق النموذج + دقة القمرة</td></tr>
+          <tr><td>Shahab-3 + قاذفة TEL</td><td>إنتاج داخلي من صور الاستعراضات العلنية</td><td class="num">10 أجزاء + منصة</td><td>لا مراجع داخلية — يُوسم دقة شكلية</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>خط الإنتاج</h3>
+        <ol class="steps">
+          <li><b>المراجع</b><span>حزمة صور ومصادر لكل سلاح، مع تحديد مستوى الدقة الممكن قبل البدء.</span></li>
+          <li><b>النمذجة</b><span>قطع منفصلة من البداية، بمقياس حقيقي بالمتر، ومحور أمامي ثابت.</span></li>
+          <li><b>إعادة الطبوغرافيا والـUV</b><span>نسخة نظيفة للمحرك، وخرائط مبنية من نموذج عالي التفصيل.</span></li>
+          <li><b>تسمية القطع</b><span>اسم كل Mesh يطابق <code>Part.meshName</code> حرفيًا — الربط لا يعتمد على الفهرسة.</span></li>
+          <li><b>ثلاث درجات جودة وخامات PBR</b><span>الجودة تعيد بناء الأشكال بعدد مقاطع مختلف (جودة عالية / متوسطة / اقتصادية).</span></li>
+          <li><b>التصدير</b><span>glTF + Draco/Meshopt، تقسيم الملفات إن تجاوز الميزانية.</span></li>
+          <li><b>فحص القبول</b><span>عدد المثلثات، النداءات، حجم الملف، والتحميل على هاتف متوسط قبل النشر.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3>وسم الدقة — يظهر على كل نموذج</h3>
+        <div class="card" style="margin-bottom:var(--s4)"><span class="tag tag--hud">دقة 1</span><p style="margin:8px 0 0;font-size:14px"><b>مطابق للأبعاد المنشورة:</b> الأبعاد الرئيسية من مصادر رسمية أو متحفية، ويُذكر مصدر كل بُعد.</p></div>
+        <div class="card" style="margin-bottom:var(--s4)"><span class="tag tag--amber">دقة 2</span><p style="margin:8px 0 0;font-size:14px"><b>مطابق شكليًا:</b> الشكل الخارجي من صور عامة، والأبعاد تقريبية.</p></div>
+        <div class="card" style="margin-bottom:var(--s4)"><span class="tag tag--danger">دقة 3</span><p style="margin:8px 0 0;font-size:14px"><b>تمثيل مبسّط:</b> أجزاء داخلية غير موثّقة، تُعرض كشرح للمبدأ لا كتصميم فعلي، وموسومة بذلك على الشاشة.</p></div>
+        <p style="font-size:13px;color:var(--fg-faint);margin:0">هذا الوسم هو ما يمنع المنصة من الادعاء بأنها تعرض ما لا تعرضه. أي نموذج بلا وسم لا يُنشر.</p>
+      </div>
+    </div>
+
+    <div class="note reveal" style="margin-top:var(--s6)">
+      <b>التكلفة — نطاقات أولية</b>
+      <p>أصل مرخّص لنموذج واحد: من عشرات إلى بضع مئات من الدولارات. إنتاج مخصص لنموذج متحفي بقطع مفصولة: من مئات إلى عدة آلاف لكل سلاح. الأرقام هنا تقديرية وتُستبدل بعروض فعلية قبل أي التزام؛ القرار الحقيقي في القسم 10.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 PERFORMANCE ================= -->
+<section class="sec" id="perf">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">06 / ميزانية الأداء</div>
+      <h2>النموذج الجميل الذي لا يعمل على هاتف متوسط فاشل</h2>
+      <p class="lede">الأرقام هنا ميزانية، لا أمنيات: كل رقم يُقاس قبل النشر، وإن تجاوزه النموذج لا يُنشر. الأهداف من المواصفات: 60 إطارًا على كمبيوتر متوسط، و30 على هاتف متوسط.</p>
+    </div>
+
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s5)">
+      <table class="tbl">
+        <thead><tr><th>المقياس</th><th>الهدف — كمبيوتر</th><th>الهدف — هاتف متوسط</th><th>كيف يُقاس</th></tr></thead>
+        <tbody>
+          <tr><td>LCP</td><td class="num">حتى 2.5s</td><td class="num">حتى 3.5s</td><td>Lighthouse على 4G مُقيّد</td></tr>
+          <tr><td>INP</td><td class="num">حتى 200ms</td><td class="num">حتى 300ms</td><td>قياس تفاعلي على العارض</td></tr>
+          <tr><td>CLS</td><td class="num">حتى 0.05</td><td class="num">حتى 0.05</td><td>Lighthouse</td></tr>
+          <tr><td>JS أولي للصفحة</td><td class="num">حتى 170KB gzip</td><td class="num">حتى 170KB gzip</td><td>حزمة البناء</td></tr>
+          <tr><td>حزمة العارض (مؤجلة)</td><td class="num">حتى 350KB gzip</td><td class="num">حتى 350KB gzip</td><td>تحميل عند الطلب فقط</td></tr>
+                                        <tr><td>المثلثات — جودة عالية</td><td class="num">حتى 350k</td><td class="num">حتى 90k (اقتصادية)</td><td>عدّاد في المشهد</td></tr>
+          <tr><td>نداءات الرسم</td><td class="num">حتى 100</td><td class="num">حتى 70</td><td>renderer.info</td></tr>
+          <tr><td>الخامات</td><td class="num">حتى 2048px · KTX2</td><td class="num">حتى 1024px · KTX2</td><td>فحص حزمة الخامات</td></tr>
+          <tr><td>الإطارات</td><td class="num">60 FPS</td><td class="num">30 FPS</td><td>قياس أثناء الدوران والتفكيك</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div>
+        <h3>سلّم البدائل عند الفشل</h3>
+        <ol class="steps">
+          <li><b>WebGL2</b><span>التجربة الكاملة: نموذج + تفكيك + محاكاة.</span></li>
+          <li><b>WebGL1</b><span>نفس النموذج بخامات مبسطة وإضاءة ثابتة، بلا تأثيرات ما بعد المعالجة.</span></li>
+          <li><b>صور 360 مُسبقة</b><span>سلسلة صور مُولَّدة من النموذج نفسه، تدور باللمس.</span></li>
+          <li><b>صور ثابتة + نص</b><span>بطاقات القطع والمواصفات تعمل دائمًا، ولو بلا مشهد ثلاثي الأبعاد.</span></li>
+        </ol>
+        <p style="font-size:13px;color:var(--fg-faint)">المحتوى لا يعتمد على WebGL للوصول إلى المعلومة. الزائر الذي لا يرى النموذج يجب أن يقرأ كل شيء.</p>
+      </div>
+      <div>
+        <h3>أوضاع الأداء</h3>
+        <div class="tbl-wrap" style="margin-bottom:var(--s5)">
+          <table class="tbl" style="min-width:0">
+            <thead><tr><th>الوضع</th><th>ما يتغير</th></tr></thead>
+            <tbody>
+              <tr><td>تلقائي</td><td>يُختار من جهاز الزائر وسرعة الشبكة</td></tr>
+              <tr><td>مرتفع</td><td>ظلال · انعكاسات · ما بعد معالجة</td></tr>
+              <tr><td>متوسط</td><td>ظل واحد · بلا انعكاسات</td></tr>
+              <tr><td>اقتصادي</td><td>إضاءة ثابتة · بلا حركة سينمائية</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="note">
+          <b>حدود GitHub Pages — تخصّ التخطيط</b>
+          <p>موقع واحد للمستخدم، حد مُوصى به 1GB للريبو والموقع، نطاق ترددي 100GB شهريًا، و10 عمليات بناء في الساعة، ومهلة نشر 10 دقائق. النماذج الكبيرة ستستهلك النطاق بسرعة، لذا خطة الأصول تتضمن نقل GLB إلى تخزين خارجي (R2/CDN) قبل التوسع، مع بقاء الصفحات على Pages.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 EDITORIAL ================= -->
+<section class="sec" id="editorial">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">07 / السياسة التحريرية</div>
+      <h2>متحف، لا منصة ترويج</h2>
+      <p class="lede">المنصة تعرض وتشرح وتوثّق. لا تُعلّم صناعة، ولا تبيع، ولا تمجّد، ولا تحقّر. هذه ليست نبرة تحريرية فقط، بل شروط قبول لكل صفحة قبل النشر.</p>
+    </div>
+
+    <div class="grid-2 reveal" style="margin-bottom:var(--s6)">
+      <div>
+        <h3>هرم المصادر</h3>
+        <ul class="checks">
+          <li><b>أساسي:</b> متاحف وطنية، وثائق حكومية منشورة، تقارير مؤسسات بحثية (IISS، SIPRI، CSIS Missile Threat، CRS)، كتب أكاديمية محكّمة.</li>
+          <li><b>ثانوي:</b> صحافة متخصصة موثوقة، وثائقيات بمصادر معلنة.</li>
+          <li><b>للاستئناس فقط:</b> ويكيبيديا (كمرشد إلى المصدر الأصلي، لا كمرجع)، منتديات، قنوات غير موثقة.</li>
+          <li><b>مرفوض:</b> محتوى مجهول المصدر، تسريبات غير موثقة، ادعاءات بلا رابط.</li>
+        </ul>
+        <h3 style="margin-top:var(--s5)">قواعد الحياد</h3>
+        <ul class="checks">
+          <li>لا تمجيد ولا تحقير، ولا صفات تقييمية («الأفضل»، «المرعب»).</li>
+          <li>لا ربط بأحداث سياسية جارية إلا كتوثيق تاريخي بتاريخ ومصدر.</li>
+          <li>عند خلاف المصادر: تُعرض الروايتان مع مرجع كل واحدة، ولا تُختار واحدة بصمت.</li>
+          <li>كل صفحة تحمل تاريخ آخر مراجعة ومن راجعها.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>قواعد قسم الصواريخ الإيراني <span class="tag tag--danger">إلزامية</span></h3>
+        <ul class="checks">
+          <li><b>مصادر مفتوحة فقط:</b> CSIS Missile Threat، IISS، SIPRI، تقارير CRS، الإعلام الرسمي لعروض الاستعراض، ومواقع المتاحف.</li>
+          <li><b>فصل صريح في كل بطاقة</b> بين «المواصفات المعلنة إيرانيًا» و«التقديرات المستقلة»، خصوصًا المدى والدقة وادعاءات فرط الصوت مثل Fattah.</li>
+          <li><b>لا تفاصيل تتجاوز الموسوعي العام</b> في الرأس الحربي أو الوقود أو التوجيه.</li>
+          <li><b>لا مواقع قواعد أو منشآت، ولا إحداثيات</b> من أي نوع.</li>
+          <li><b>لغة محايدة تمامًا</b>، بلا ربط بأحداث سياسية جارية إلا كتوثيق تاريخي بتاريخ ومصدر.</li>
+          <li><b>عند الخلاف:</b> الروايتان مع المرجع.</li>
+          <li><b>النماذج</b> تُبنى من صور علنية واستعراضات عسكرية بدقة هندسية، وتُوسم بدرجة دقتها.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="reveal">قائمة الامتثال قبل نشر أي سلاح</h3>
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s6)">
+      <table class="tbl">
+        <thead><tr><th>#</th><th>البند</th><th>ما يمنع النشر</th></tr></thead>
+        <tbody>
+          <tr><td class="num">01</td><td>كل رقم له مرجع في <code>Source</code></td><td>رقم بلا مصدر أو بمصدر «للاستئناس»</td></tr>
+          <tr><td class="num">02</td><td>فصل المعلن عن المستقل في كل بطاقة</td><td>خلط الادعاء الرسمي بتقدير بحثي</td></tr>
+          <tr><td class="num">03</td><td>لا إحداثيات ولا مواقع منشآت</td><td>أي إحداثي أو وصف موقع دقيق</td></tr>
+          <tr><td class="num">04</td><td>لا تفاصيل تتجاوز الموسوعي في الرأس/الوقود/التوجيه</td><td>أرقام أو مواصفات تشغيلية</td></tr>
+          <tr><td class="num">05</td><td>لا تعليمات تجميع أو تصنيع أو تحسين</td><td>أي خطوة «كيف تصنع» أو «كيف تعدّل»</td></tr>
+          <tr><td class="num">06</td><td>لا بيع ولا روابط شراء ولا دعوة للاقتناء</td><td>أي رابط تجاري أو سعر</td></tr>
+          <tr><td class="num">07</td><td>لغة محايدة، بلا صفات تقييمية</td><td>وصف تحريضي أو ساخر</td></tr>
+          <tr><td class="num">08</td><td>وسم درجة دقة النموذج ظاهر</td><td>نموذج بلا وسم</td></tr>
+          <tr><td class="num">09</td><td>ترخيص الأصل موثّق ومطابق لشروط الاستخدام</td><td>أصل بلا إثبات ترخيص</td></tr>
+          <tr><td class="num">10</td><td>مراجعة بشرية ثانية موقّعة</td><td>نشر بلا مراجع</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="note">
+        <b>الإعلانات: لا نبني عليها</b>
+        <p>سياسات Google للناشرين تضع محتوى الأسلحة تحت قيود: الترويج للبيع، أو تعليمات التجميع والتحسين، تُصنَّف محتوى مقيّدًا. المحتوى التعليمي أو الواقعي قد يعمل بلا قيود، لكن القرار لـGoogle وليس لنا. لذلك: الإعلانات خيار لاحق لا افتراض، ولا تُصمَّم الواجهة حولها، ولا يوجد أي زر شراء أو رابط تجاري في المنصة.</p>
+      </div>
+      <div class="ok">
+        <b>ما يجعل هذا قابلًا للدفاع</b>
+        <p>منصة تشرح تاريخ وتقنية معروضات متحفية، بلا تعليمات ولا بيع ولا دعوة، ومصادرها معلنة على كل رقم. هذا هو الفرق بين متحف رقمي ودليل استخدام، وهو أيضًا ما يحمي المشروع قانونيًا وإعلانيًا.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 ARCHITECTURE ================= -->
+<section class="sec" id="arch">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">08 / البنية والنشر</div>
+      <h2>ساكن أولًا — وما يحتاج خادمًا يُقال صريحًا</h2>
+      <p class="lede">النشر على GitHub Pages بحساب سيف، مثل باقي منصاته. هذا يعني: لا خادم، لا قاعدة بيانات، لا جلسات. لذلك تُبنى المنصة بحيث يكون كل المحتوى العام ساكنًا، ويُضاف الخادم فقط لما يحتاجه فعلًا.</p>
+    </div>
+
+    <div class="tbl-wrap reveal" style="margin-bottom:var(--s6)">
+      <table class="tbl">
+        <thead><tr><th>القدرة</th><th>ساكنة على Pages</th><th>تحتاج Vercel / Postgres / Auth</th><th>ملاحظة</th></tr></thead>
+        <tbody>
+          <tr><td>صفحات المحتوى والقطعات</td><td><span class="tag tag--hud">نعم</span></td><td>—</td><td>توليد مسبق لكل مسار</td></tr>
+          <tr><td>العارض والتفكيك والمحاكاة</td><td><span class="tag tag--hud">نعم</span></td><td>—</td><td>WebGL في المتصفح</td></tr>
+          <tr><td>البحث</td><td><span class="tag tag--hud">نعم</span></td><td>—</td><td>فهرس JSON + بحث محلي</td></tr>
+          <tr><td>صور المشاركة OG</td><td><span class="tag tag--hud">نعم</span></td><td>—</td><td>تُولَّد وقت البناء لكل صفحة</td></tr>
+          <tr><td>Sitemap وrobots</td><td><span class="tag tag--hud">نعم</span></td><td>—</td><td>ملفات ثابتة</td></tr>
+          <tr><td>المفضلة</td><td><span class="tag tag--amber">جزئيًا</span></td><td>للمزامنة بين الأجهزة</td><td>localStorage أولًا</td></tr>
+          <tr><td>الحسابات والأدوار</td><td><span class="tag tag--danger">لا</span></td><td>Auth.js + قاعدة بيانات</td><td>Admin · Editor · Reviewer · Contributor</td></tr>
+          <tr><td>لوحة الإدارة</td><td><span class="tag tag--danger">لا</span></td><td>خادم + قاعدة بيانات</td><td>الكتابة والنشر والمراجعة</td></tr>
+          <tr><td>رفع GLB والتحقق منه</td><td><span class="tag tag--danger">لا</span></td><td>خادم + تخزين كائنات</td><td>فحص النوع والحجم، بلا تنفيذ كود</td></tr>
+          <tr><td>Signed URLs وتقسيم النماذج</td><td><span class="tag tag--danger">لا</span></td><td>تخزين + توقيع</td><td>R2 أو ما يعادله</td></tr>
+          <tr><td>الاقتراحات والبلاغات</td><td><span class="tag tag--danger">لا</span></td><td>خادم + مراجعة</td><td>لا نشر مباشر من المستخدم</td></tr>
+          <tr><td>Rate limiting وAudit log</td><td><span class="tag tag--danger">لا</span></td><td>خادم</td><td>حماية اللوحة وتتبّع التغييرات</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="card">
+        <span class="mini">المسار المقترح</span>
+        <h4>محتوى في Git، ثم قاعدة بيانات عند الحاجة</h4>
+        <p style="font-size:14px">المراحل 1–3: كل السلاح والقطع ملفات JSON/MDX في الريبو، والبناء يولّد الصفحات، وكل تعديل يمر بمراجعة Pull Request. لا خادم، لا تكلفة، ولا سطح هجوم.</p>
+        <p style="font-size:14px;margin-bottom:0">المرحلة 4: تُضاف لوحة الإدارة على Vercel + Postgres، وتُصدّر بياناتها إلى ملفات ثابتة عند النشر. المحتوى العام يبقى ساكنًا وسريعًا.</p>
+      </div>
+      <div class="card">
+        <span class="mini">ما يعمل اليوم</span>
+        <h4>هذه الصفحة فقط</h4>
+        <p style="font-size:14px">صفحة واحدة ساكنة، بلا JavaScript إطار عمل، تُثبت أن الهوية والاتجاه يمكن الحكم عليهما قبل كتابة سطر من كود المنصة.</p>
+        <p style="font-size:14px;margin-bottom:0">لا شيء آخر من الجدول أعلاه منفَّذ — ولا حتى البحث.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 PHASES ================= -->
+<section class="sec" id="phases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">09 / خطة المراحل</div>
+      <h2>خمس مراحل، كل واحدة تعمل قبل التالية</h2>
+      <p class="lede">لا تُبدأ مرحلة قبل أن تعمل التي قبلها في متصفح حقيقي على الحاسوب والهاتف، مع فحص TypeScript وبناء نظيف وكونسول خالٍ من الأخطاء.</p>
+    </div>
+
+    <div class="tbl-wrap reveal">
+      <table class="tbl">
+        <thead><tr><th>المرحلة</th><th>المخرج</th><th>بوابة القبول</th><th>الحالة</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1 — الاتجاه</td>
+            <td>الرؤية · نظام التصميم · خريطة الصفحات · نموذج البيانات · خطة الأصول · ميزانية الأداء · السياسة التحريرية</td>
+            <td>صفحة حيّة تُراجع ويُحكم على الاتجاه قبل أي كود منتج</td>
+            <td><span class="tag tag--amber">هذه الصفحة</span></td>
+          </tr>
+          <tr>
+            <td>2 — الأساس</td>
+            <td>مشروع Next.js، الرئيسية، عارض 3D قابل لإعادة الاستخدام، Hotspots، بطاقة القطعة، AK-47</td>
+            <td>عارض يعمل على هاتف متوسط داخل ميزانية الأداء، وكونسول نظيف</td>
+            <td><span class="tag">التالي</span></td>
+          </tr>
+          <tr>
+            <td>3 — العمق</td>
+            <td>التفكيك، محاكاة الآلية، الطبقات، المقطع العرضي، انتقالات الكاميرا، المقارنة، الخط الزمني</td>
+            <td>كل مرحلة تفكيك قابلة للقفز، ولا انقطاع في الحركة</td>
+            <td><span class="tag">مخطط</span></td>
+          </tr>
+          <tr>
+            <td>4 — المحتوى والإدارة</td>
+            <td>قاعدة البيانات، لوحة الإدارة، الملف التاريخي، الخريطة، البحث، SEO، قسم الترسانة الإيرانية</td>
+            <td>نشر محتوى كامل بلا لمس الكود، وقائمة امتثال موقّعة لكل صفحة</td>
+            <td><span class="tag">مخطط</span></td>
+          </tr>
+          <tr>
+            <td>5 — الإطلاق</td>
+            <td>الأداء، الهاتف، إمكانية الوصول، الأمان، النشر، README كامل</td>
+            <td>WCAG AA، 60/30 إطارًا، بدائل WebGL، فحص أمني للوحة</td>
+            <td><span class="tag">مخطط</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10 DECISIONS ================= -->
+<section class="sec" id="decisions">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">10 / القرارات المفتوحة</div>
+      <h2>ما يحتاج قرارًا منك قبل المرحلة 2</h2>
+      <p class="lede">كل بند هنا يغيّر الجدول أو الميزانية. التوصية مكتوبة، والقرار لك.</p>
+    </div>
+
+    <div class="grid-2 reveal">
+      <div class="card">
+        <span class="mini">قرار 01</span>
+        <h4>ميزانية الأصول ثلاثية الأبعاد</h4>
+        <p style="font-size:14px">إنتاج داخلي كامل (أبطأ، ملكية كاملة)، أم شراء وترخيص (أسرع، بقيود ترخيص)، أم مزيج؟</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> AK-47 إنتاج داخلي بالكامل كإثبات قدرة، والمدرعة والطائرة أصل مرخّص بعد فحص الترخيص. النموذج الرابع داخلي لأنه لا يوجد له أصل موثوق.</p>
+      </div>
+      <div class="card">
+        <span class="mini">قرار 02</span>
+        <h4>درجة الدقة المقبولة لكل سلاح</h4>
+        <p style="font-size:14px">هل نقبل «تمثيل مبسّط» للأجزاء الداخلية غير الموثّقة، بشرط الوسم الواضح على الشاشة؟ أم نعرض الخارجي فقط؟</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> القبول مع وسم دقة إلزامي ظاهر، لأن البديل هو إما الامتناع عن الشرح أو اختلاق تفاصيل.</p>
+      </div>
+      <div class="card">
+        <span class="mini">قرار 03</span>
+        <h4>الخادم: الآن أم لاحقًا؟</h4>
+        <p style="font-size:14px">لوحة إدارة وقاعدة بيانات من البداية، أم محتوى في Git ولوحة إدارة في المرحلة 4؟</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> Git أولًا. لا خادم قبل أن يوجد محتوى يستحق إدارته، ولا تكلفة استضافة قبل أن يعمل الموقع.</p>
+      </div>
+      <div class="card">
+        <span class="mini">قرار 04</span>
+        <h4>الإنجليزية: من أول يوم أم لاحقًا؟</h4>
+        <p style="font-size:14px">i18n كامل من المرحلة 2، أم عربية أولًا مع بنية جاهزة للترجمة؟</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> العربية أولًا مع فصل حقول اللغتين في البيانات. الترجمة تُضاف بلا إعادة بناء واجهة.</p>
+      </div>
+      <div class="card">
+        <span class="mini">قرار 05</span>
+        <h4>الإعلانات</h4>
+        <p style="font-size:14px">هل نخطّط لـAdSense كمصدر دخل؟</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> لا. محتوى الأسلحة مقيّد في سياسات Google، والاعتماد عليه قد يفرض تغيير المحتوى نفسه. تُترك كخيار لاحق غير محسوب في الخطة.</p>
+      </div>
+      <div class="card">
+        <span class="mini">قرار 06</span>
+        <h4>AR / WebXR</h4>
+        <p style="font-size:14px">ميزة «شاهد السلاح في غرفتك» على الهاتف.</p>
+        <p style="font-size:14px;margin-bottom:0"><b>التوصية:</b> مؤجلة إلى ما بعد الإطلاق. تكلفتها عالية، وقيمتها تعليمية محدودة مقارنة بالتفكيك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site">
+  <div class="wrap">
+    <h3>المصادر التي تستند إليها أرقام هذه الوثيقة</h3>
+    <ol style="font-size:13px;line-height:1.8">
+      <li>حدود GitHub Pages (1GB، 100GB شهريًا، 10 عمليات بناء/ساعة، مهلة 10 دقائق): <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">docs.github.com/en/pages/.../github-pages-limits</a></li>
+      <li>شروط «Editorial Use Only» على TurboSquid ومنع الاستخدام التجاري والإعلاني: <a href="https://www.turbosquid.com/help/en/articles/9937424-editorial-use-information">turbosquid.com/help/en/articles/9937424-editorial-use-information</a></li>
+      <li>مثال سعري لنموذج AK-47 (49 دولارًا): <a href="https://www.turbosquid.com/3d-models/ak47-3d-model-1756700">turbosquid.com/3d-models/ak47-3d-model-1756700</a></li>
+      <li>تراخيص Creative Commons على Sketchfab (CC BY افتراضيًا، وNC/ND/SA اختيارية): <a href="https://sketchfab.com/blogs/community/an-introduction-to-creative-commons-licenses/">sketchfab.com/blogs/community/an-introduction-to-creative-commons-licenses</a></li>
+      <li>Smithsonian Open Access (ملايين العناصر ثنائية وثلاثية الأبعاد للتنزيل وإعادة الاستخدام): <a href="https://www.si.edu/openaccess">si.edu/openaccess</a></li>
+      <li>سياسة Google للناشرين — الأسلحة والقطع المرتبطة بها: <a href="https://support.google.com/publisherpolicies/answer/10436972">support.google.com/publisherpolicies/answer/10436972</a></li>
+      <li>سياسة Google للناشرين — أسلحة أخرى (وتشمل استثناء المحتوى التعليمي والواقعي): <a href="https://support.google.com/publisherpolicies/answer/10437797">support.google.com/publisherpolicies/answer/10437797</a></li>
+      <li>نظرة عامة على سياسات وقيود الناشرين في AdSense: <a href="https://support.google.com/adsense/answer/10008391">support.google.com/adsense/answer/10008391</a></li>
+      <li>CSIS Missile Threat — أحد المصادر الأساسية المحددة لقسم الصواريخ: <a href="https://missilethreat.csis.org/">missilethreat.csis.org</a></li>
+      <li>SIPRI — بيانات تجارة الأسلحة والإنفاق العسكري: <a href="https://www.sipri.org/">sipri.org</a></li>
+      <li>IISS — التقويم العسكري ومراجع القدرات: <a href="https://www.iiss.org/">iiss.org</a></li>
+    </ol>
+    <p class="fine">
+      Arsenal 3D — وثيقة اتجاه المرحلة 1 · 9 ديسمبر 2026 · نسخة 0.1.<br>
+      كل ما في هذه الصفحة مُنفَّذ فعليًا: صفحة ساكنة واحدة. لا نماذج ثلاثية الأبعاد، ولا قاعدة بيانات، ولا عارض — وما لم يُنفَّذ مذكور كخطة بمرحلته.
+    </p>
+  </div>
+</footer>
+
+<script src="app.js?v=3"></script>
+</body>
+</html>
